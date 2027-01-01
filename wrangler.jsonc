@@ -10,6 +10,6 @@
     "binding": "DB",
     "database_name": "muse-relay-nadia-db",
     "database_id": "e2519068-cffd-4da2-bbbb-3827107149b5"
-  }],
-  "triggers": { "crons": ["2,7,12,17,22,27,32,37,42,47,52,57 * * * *"] }
-}
+  }]
+  }
+  
